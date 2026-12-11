@@ -1,0 +1,15 @@
+{
+  "name": "seraphon-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Seraphon desktop music player",
+  "author": "Seraphon",
+  "main": "main.cjs",
+  "scripts": {
+    "release": "node package.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  }
+}

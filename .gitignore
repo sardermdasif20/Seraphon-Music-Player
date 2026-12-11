@@ -1,0 +1,12 @@
+﻿node_modules/
+.next/
+out/
+android/.gradle/
+android/build/
+android/app/build/
+*.apk
+*.zip
+.env*
+
+*.exe
+.cache/

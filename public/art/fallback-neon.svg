@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#100f36"/><stop offset=".66" stop-color="#562260"/><stop offset="1" stop-color="#181035"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffcfad"/><stop offset=".62" stop-color="#ff7c9f"/><stop offset="1" stop-color="#d044d6"/></linearGradient>
+    <pattern id="windows" width="16" height="17" patternUnits="userSpaceOnUse"><path d="M2 4h7v2H2z" fill="#eda4ed" opacity=".62"/></pattern>
+    <clipPath id="sun-edge"><circle cx="242" cy="180" r="116"/></clipPath>
+    <clipPath id="buildings"><use href="#skyline"/></clipPath>
+  </defs>
+  <path fill="url(#night)" d="M0 0h480v480H0z"/>
+  <g fill="#eacfff" opacity=".8"><circle cx="83" cy="81" r="2"/><circle cx="54" cy="141" r="1"/><circle cx="146" cy="49" r="2"/>
+    <circle cx="347" cy="63" r="2"/><circle cx="408" cy="117" r="2"/><circle cx="380" cy="30" r="1"/><path d="M406 52h14m-7-7v14" stroke="#e7c8ff"/></g>
+  <g clip-path="url(#sun-edge)">
+    <path fill="url(#sun)" d="M124 62h240v240H124z"/>
+    <path d="M120 196h250m-250 19h250m-250 20h250m-250 20h250m-250 20h250" stroke="#542262" stroke-width="4"/>
+  </g>
+  <path d="M0 280 40 262l44 11 35-52 36 51 13-12 20 27 95 2 39-32 34 16 42-65 36 52 46 19v78H0Z" fill="#37234b"/>
+  <path id="skyline" d="M0 259h26v-31h22v-18h12v18h15v65h21v-46h29v15h18v-42h41v55h15v-10h24v41h19v-60h34v-25h25v25h14v38h25v-97h15v-22h9v22h10v97h24v-59h26v23h14v-21h42v105H0Z" fill="#171331"/>
+  <path d="M0 180h480v155H0z" fill="url(#windows)" opacity=".66" clip-path="url(#buildings)"/>
+  <path d="M0 335h480v145H0z" fill="#20123c"/>
+  <path d="M0 335h480M0 354h480M0 380h480M0 420h480M0 473h480M240 335-64 480m304-145L43 480m197-145L141 480m99-145v145m0-145 99 145m-99-145 197 145m-197-145 304 145" stroke="#ad56d0" stroke-opacity=".72" fill="none"/>
+  <path d="M140 455h200l-54-32-60-1z" fill="#27173e" stroke="#f98bbf" stroke-width="2"/><path d="M161 451h161" stroke="#ffb3d0" stroke-width="3"/>
+</svg>

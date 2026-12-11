@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs>
+    <radialGradient id="room" cx=".7" cy=".23" r=".94"><stop stop-color="#7d4a33"/><stop offset=".54" stop-color="#282144"/><stop offset="1" stop-color="#13162d"/></radialGradient>
+    <linearGradient id="metal" x2="1" y2=".72"><stop stop-color="#8a452d"/><stop offset=".4" stop-color="#e7a964"/><stop offset=".66" stop-color="#ffdf91"/><stop offset="1" stop-color="#b86338"/></linearGradient>
+  </defs>
+  <path fill="url(#room)" d="M0 0h480v480H0z"/>
+  <circle cx="356" cy="134" r="110" fill="#eb9550" opacity=".16"/><circle cx="356" cy="134" r="78" fill="#ffd399" opacity=".085"/>
+  <g transform="rotate(-12 238 260)">
+    <path d="m42 285 411-83m-398 126 411-83m-403 136 408-84" stroke="#a38bb3" stroke-width="2" opacity=".16"/>
+    <path d="M310 110c-67-18-93 12-92 55l7 147c3 54-44 64-67 39-18-20 1-60 17-81l-51-19c-21 45-36 111-2 147 56 63 149 28 150-43l-9-183c-1-29 21-35 53-22z" fill="#1b1830" opacity=".55" transform="translate(9 12)"/>
+    <path d="M310 110c-67-18-93 12-92 55l7 147c3 54-44 64-67 39-18-20 1-60 17-81l-51-19c-21 45-36 111-2 147 56 63 149 28 150-43l-9-183c-1-29 21-35 53-22z" fill="url(#metal)" stroke="#ffd598" stroke-width="2"/>
+    <path d="M319 111l42-1 21 14-51 16-14 11z" fill="#1f233e" stroke="#a88270" stroke-width="3"/>
+    <ellipse cx="150" cy="253" rx="37" ry="13" transform="rotate(16 150 253)" fill="#753a39" stroke="#ffda91" stroke-width="5"/>
+    <path d="M232 169l10 163c7 56-49 79-86 63" fill="none" stroke="#fff5c0" stroke-width="4" opacity=".72"/>
+    <path d="M246 186h33m-31 26h33m-30 26h31m-29 29h32m-29 26h33" stroke="#834833" stroke-width="4"/>
+    <g fill="#ffe4b6" stroke="#9c5535" stroke-width="2"><circle cx="278" cy="186" r="8"/><circle cx="281" cy="212" r="8"/><circle cx="282" cy="239" r="8"/><circle cx="285" cy="267" r="8"/><circle cx="288" cy="294" r="8"/></g>
+  </g>
+  <path d="M42 26h396v426H42z" fill="none" stroke="#dfaf8b" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M54 46h34m-17-13v30m320 335h34m-17-13v30" stroke="#f5bd79" opacity=".57" stroke-width="2"/>
+</svg>

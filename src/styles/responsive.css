@@ -1,0 +1,104 @@
+@container seraphon (max-width: 1149px) {
+  .app-shell { grid-template-columns: 199px minmax(0,1fr); grid-template-areas: "sidebar top" "sidebar main" "player player"; }
+  .app-shell.sidebar-small { grid-template-columns: 68px minmax(0,1fr); }
+  .monitor-scroll { display: none; }
+}
+@container seraphon (max-width: 760px) {
+  .app-shell, .app-shell.sidebar-small {
+    --side-padding: 15px;
+    grid-template-columns: minmax(0,1fr); grid-template-rows: calc(101px + var(--safe-top)) minmax(0,1fr) 61px calc(54px + var(--safe-bottom));
+    grid-template-areas: "top" "main" "player" "nav";
+  }
+  .mobile-auto-reason { display: flex; align-items: center; gap: 5px; margin: -4px 0 9px; color: var(--text-muted); font-size: 10px; }
+  .mobile-auto-reason svg { color: var(--accent-glow); }
+  .mobile-auto-reason span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .sidebar { display: none; }
+  .mobile-brand { display: flex; font-size: 20px; justify-self: start; }
+  .mobile-brand .brand-icon { height: 31px; width: 31px; }
+  .mobile-brand .brand-mark { width: 23px; height: 23px; }
+  .topbar { display: grid; grid-template-columns: minmax(0,1fr) auto; grid-template-rows: 40px 37px; justify-content: stretch;
+    gap: 5px 8px; padding-top: calc(7px + var(--safe-top)); }
+  .top-search { grid-column: 1/-1; grid-row: 2; width: 100%; max-width: none; height: 34px; }
+  .top-search kbd { display: none; }
+  .top-tools { gap: 7px; }
+  .auto-toggle { min-height: 31px; gap: 5px; padding-inline: 8px 5px; font-size: 10px; }
+  .auto-toggle b { font-size: 8px; padding: 2px 5px; }
+  .auto-toggle svg { width: 13px; height: 13px; }
+  .settings-button { width: 31px; height: 31px; }
+  .settings-button svg { width: 16px; height: 16px; }
+  .main-content { padding-top: 17px; padding-bottom: 23px; }
+  .page-heading h1 { font-size: clamp(29px, 7.7vw, 41px); }
+  .page-heading { margin-bottom: 13px; }
+  .hero { min-height: 213px; }
+  .hero-image { object-position: 58% center; }
+  .hero::before { background: linear-gradient(90deg,#130b25e8,#150d27b0 45%,#160e3018 93%); }
+  .hero-copy { padding: 19px 0 21px 18px; max-width: 83%; }
+  .hero h2 { font-size: clamp(44px, 12vw, 65px); }
+  .hero p { font-size: 12px; max-width: 240px; }
+  .hero-actions { margin-top: 15px; gap: 6px; }
+  .hero-actions .button { font-size: 11px; min-height: 34px; gap: 5px; padding: 7px 10px; }
+  .hero-credit { display: none; }
+  .moods-section { margin-block: 18px 20px; }
+  .section-heading h2 { font-size: 22px; }
+  .mood-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
+  .mood-card { aspect-ratio: 1.57; }
+  .mood-card-caption { bottom: 10px; left: 9px; right: 7px; }
+  .mood-card-caption strong { font-size: clamp(15px, 4.4vw, 22px); }
+  .mood-card-caption svg { width: 15px; }
+  .track-row { grid-template-columns: 19px minmax(0,1fr) 26px 28px 25px; gap: 5px; }
+  .track-table-catalog .track-row { grid-template-columns: 17px minmax(0,1fr) minmax(36px,.36fr) 24px 25px; }
+  .track-table-catalog .row-like, .track-genre { display: none; }
+  .track-row .icon-button { width: 25px; }
+  .track-time { font-size: 10px; }
+  .track-identity { gap: 7px; }
+  .source-tag { font-size: 9px; }
+  .player-dock { grid-template-columns: minmax(0,1fr) auto; padding: 0 11px 0 13px; gap: 4px; }
+  .player-current { gap: 5px; }
+  .player-identity { gap: 8px; }
+  .player-identity .art { width: 40px; height: 40px; }
+  .player-current strong { font-size: 12px; }
+  .player-dock :is(.player-controls,.utility-transport) { display: none; }
+  .player-dock .transport { gap: 7px; }
+  .player-dock .play-button { height: 35px; width: 35px; }
+  .player-dock .play-button svg { width: 16px; height: 16px; }
+  .mobile-nav { grid-area: nav; z-index: 3; display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); align-items: center; gap: 4px;
+    padding: 2px 8px var(--safe-bottom); background: var(--side-bg); border-top: 1px solid var(--rule); }
+  .mobile-nav .nav-item { height: 45px; display: flex; justify-content: center; align-items: center; flex-direction: column; font-size: 9px; padding: 0; gap: 3px; }
+  .mobile-nav .nav-item svg { width: 17px; height: 17px; }
+  .mobile-nav .nav-item span { display: block; }
+  .mobile-nav .nav-item.current-nav { background: transparent; }
+  .inline-mini { top: calc(102px + var(--safe-top)); right: 13px; }
+  .toast { right: 12px; bottom: calc(121px + var(--safe-bottom)); }
+  .stats-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .theme-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .theme-count { display: none; }
+  .theme-filters select { max-width: 51%; }
+  .now-dialog { margin: 0; width: 100vw; max-width: none; height: 100dvh; max-height: none; border: none; border-radius: 0; }
+  .now-dialog .dialog-inner { padding: calc(17px + var(--safe-top)) 17px calc(20px + var(--safe-bottom)); }
+  .now-dialog .dialog-head { padding-left: 2px; }
+  .sheet-grip { display: flex; position: sticky; top: 0; z-index: 1; align-items: center; justify-content: center; gap: 3px; margin: -9px auto 4px; height: 24px;
+    border: 0; padding: 4px 16px; background: transparent; color: var(--text-muted); touch-action: none; }
+  .sheet-grip span { width: 27px; height: 3px; border-radius: 4px; background: currentColor; }
+  .now-sheet .sheet-cover { width: min(87vw, 270px); }
+}
+@container seraphon (max-width: 475px) {
+  .dialog:not(.now-dialog,.visual-dialog) { width: calc(100% - 18px); }
+  .dialog-inner { padding: 14px 12px 16px; }
+  .theme-creator { grid-template-columns: 1fr; }
+  .theme-card-label { padding: 7px; }
+  .track-table-catalog .track-time { display: none; }
+  .track-table-catalog .track-row { grid-template-columns: 17px minmax(0,1fr) minmax(45px,.36fr) 25px; }
+  .stats-grid { grid-template-columns: 1fr; }
+  .mix-banner { padding: 10px; gap: 9px; }
+  .mix-banner .eyebrow { font-size: 9px; }
+  .mix-banner h1 { font-size: clamp(22px, 7vw, 37px); }
+  .mix-banner p, .mix-banner .muted { font-size: 10px; }
+  .details-track .art { width: 77px; height: 77px; }
+  .detail-facts { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@container seraphon (max-width: 325px) {
+  .mobile-brand { font-size: 17px; }
+  .auto-toggle span { display: none; }
+  .discover-heading .text-button { font-size: 10px; }
+  .mood-card-caption svg { display: none; }
+}

@@ -1,0 +1,65 @@
+.controls {
+  position: relative;
+  flex: 0 0 auto;
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+  padding-top: 9px;
+}
+.toolbar { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.track { flex: 1; min-width: 0; }
+.trackText { display: grid; min-width: 0; gap: 1px; font-size: 12px; }
+.trackText > * { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.trackText span { color: var(--text-muted); font-size: 10px; }
+.actions { flex: none; display: flex; align-items: center; gap: 5px; }
+.lock { border-radius: 999px; min-height: 36px; padding-inline: 9px; }
+.lock[aria-pressed=true] { color: var(--accent-glow); border-color: var(--accent-glow); background: var(--soft-accent); }
+.settingsButton { height: 36px; width: 36px; border: 1px solid var(--border-color); background: var(--surface-glass); }
+.play { min-height: 36px; min-width: 36px; padding: 0 7px; justify-content: center; }
+.settings {
+  position: absolute;
+  z-index: 2;
+  inset-inline-end: 0;
+  inset-block-end: calc(100% + 7px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: min(100%, 260px);
+  padding: 10px 11px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--control-radius);
+  color: var(--text-primary);
+  background: var(--surface-deep);
+  box-shadow: var(--shadow-depth);
+  font-size: 12px;
+}
+.settings button { flex: none; }
+.picker {
+  position: relative;
+  display: flex;
+  gap: 6px;
+  min-width: 0;
+  overflow: auto hidden;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
+  padding: 2px 2px 4px;
+}
+.chip {
+  flex: none;
+  max-width: min(190px,80%);
+  padding-inline: 10px;
+  min-height: 34px;
+  white-space: nowrap;
+}
+.chip span { display: block; overflow: hidden; text-overflow: ellipsis; }
+.chip[aria-pressed=true] { color: var(--accent-glow); border-color: var(--accent-glow); background: var(--soft-accent); }
+
+@container seraphon (max-width: 340px) {
+  .toolbar { flex-wrap: wrap; }
+  .track { flex-basis: 100%; }
+  .actions { margin-inline-start: auto; }
+  .lock, .settingsButton, .play { min-height: 32px; }
+  .settingsButton { height: 32px; width: 32px; }
+}

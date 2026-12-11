@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs>
+    <linearGradient id="hall" x2=".6" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#271326"/><stop offset=".55" stop-color="#5e182c"/><stop offset="1" stop-color="#170f26"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffe8ae"/><stop offset=".36" stop-color="#d87951"/><stop offset="1" stop-color="#3b162c"/>
+    </radialGradient>
+    <linearGradient id="brass"><stop stop-color="#a54d42"/><stop offset=".48" stop-color="#f0cb86"/><stop offset="1" stop-color="#af6244"/></linearGradient>
+  </defs>
+  <path fill="url(#hall)" d="M0 0h480v480H0z"/>
+  <rect x="30" y="33" width="420" height="414" rx="5" fill="none" stroke="#c2926b" stroke-opacity=".45"/>
+  <path d="M72 389V187a168 151 0 0 1 336 0v202H72Z" fill="#36182e" stroke="url(#brass)" stroke-width="9"/>
+  <path d="M95 366V196a145 128 0 0 1 290 0v170H95Z" fill="url(#light)" stroke="#e3aa74" stroke-width="3"/>
+  <path d="M96 135c22 6 62 14 102-47 30-3 59-3 89 1 32 55 78 60 96 46l6-32L239 54z" fill="#7c263c"/>
+  <path d="M95 144q55 21 102-47M385 144q-55 21-102-47" fill="none" stroke="#ffd891" stroke-opacity=".55" stroke-width="3"/>
+  <g fill="#3d162e" stroke="#ab5c54" stroke-width="2">
+    <path d="M96 152c24 31 35 90 24 160h-24zM384 152c-24 31-35 90-24 160h24z"/>
+    <path d="M126 285q10 29 0 75H96v-41zM354 285q-10 29 0 75h30v-41z"/>
+  </g>
+  <path d="M239 131v57m-43-25q42 45 86 0m-70 24 27 32 27-32" stroke="#f6d290" stroke-width="3" fill="none"/>
+  <circle cx="239" cy="151" r="9" fill="#fff0bc"/>
+  <ellipse cx="240" cy="354" rx="128" ry="28" fill="#cf8864" opacity=".83"/>
+  <path d="M228 278h26v7h-26zM221 358l20-74 20 74M215 318h52" fill="none" stroke="#282036" stroke-width="4"/>
+  <path d="M95 376h290l28 13H67zm-42 24h374l18 8H35z" fill="url(#brass)" opacity=".78"/>
+  <path d="M37 429h406" stroke="#c37f6a" stroke-width="2" stroke-dasharray="2 8"/>
+</svg>

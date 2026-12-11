@@ -1,0 +1,6 @@
+Seraphon Windows desktop third-party notices
+
+The desktop runtime includes Electron and Chromium. Their license texts and
+upstream notices are included with the runtime.
+
+Artwork credits are provided in ART-CREDITS.md.

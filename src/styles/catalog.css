@@ -1,0 +1,73 @@
+.track-artwork > .art-fallback { position: absolute; inset: 0; background-size: cover; background-position: center; overflow: hidden; }
+.art-eq { position: absolute; right: 6%; bottom: 6%; width: 23%; min-width: 9px; max-width: 31px; aspect-ratio: 1;
+  display: grid; place-items: center; border-radius: 28%; background: #120b22dd; color: var(--accent-glow); box-shadow: 0 1px 6px #08061190; }
+.art-eq svg { width: 72%; height: 72%; stroke-width: 2.3; }
+.track-artwork > img { position: absolute; inset: 0; opacity: 0; transition: opacity .17s; }
+.track-artwork > .cover-ready { opacity: 1; }
+.station-artwork > .cover-ready { object-fit: contain; padding: 4%; background: var(--surface-raised); }
+.track-cell { position: relative; min-width: 0; }
+.track-cell > .track-identity { width: 100%; }
+.track-cell:has(.track-author) .track-title { align-self: start; padding-top: 3px; }
+.track-author { position: absolute; left: 47px; right: 0; bottom: 2px; min-width: 0; display: flex; align-items: center;
+  pointer-events: none; color: var(--text-muted); gap: 3px; font-size: 10px; line-height: 1.4; }
+.track-author button { pointer-events: auto; color: inherit; padding: 0; border: 0; background: transparent; font-size: inherit; text-align: left;
+  max-width: 85%; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; flex: 0 1 auto; }
+.track-author button:hover { color: var(--accent-glow); text-decoration: underline; }
+.track-album { flex: 1 1 auto; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.track-station-info { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.catalog-scopes { margin: -5px 0 19px; padding-bottom: 12px; border-bottom: 1px solid var(--rule); gap: 7px; }
+.catalog-scopes .chip { padding: 8px 14px; font-size: 12px; }
+.catalog-sources { gap: 5px; margin-top: 1px; }
+.catalog-sources .chip { min-height: 28px; padding: 4px 9px; font-size: 11px; }
+.catalog-refine { margin: 10px 0 12px; padding-top: 8px; border-top: 1px solid var(--rule); gap: 6px; }
+.catalog-refine > svg { color: var(--text-muted); margin-inline-end: 3px; }
+.catalog-refine select { margin-left: auto; }
+.catalog-refine .chip[aria-pressed=true], .catalog-page .chip[aria-pressed=true] { color: var(--accent-glow); border-color: var(--accent-glow); background: var(--soft-accent); }
+.catalog-artist { display: flex; align-items: center; gap: 16px; border-radius: var(--radius-ui); border: 1px solid var(--rule); padding: 13px; margin: 0 0 13px;
+  background: linear-gradient(135deg, var(--soft-accent), var(--surface-glass)); }
+.catalog-artist > .art { width: clamp(64px, 9vw, 108px); aspect-ratio: 1; }
+.catalog-artist h2 { font-size: clamp(24px, 4vw, 40px); font-weight: 690; line-height: 1.05; margin-bottom: 5px; overflow-wrap: anywhere; }
+.catalog-artist a { margin-left: 8px; }
+.catalog-section-title, .catalog-album-section > h2 { margin: 10px 0; font-weight: 660; font-size: 21px; }
+.catalog-album-section { margin-bottom: 12px; }
+.catalog-albums { display: grid; grid-template-columns: repeat(auto-fill, minmax(127px, 1fr)); gap: 8px; }
+.catalog-album { min-width: 0; text-align: left; padding: 6px; border-radius: var(--control-radius); border: 1px solid var(--rule); background: var(--surface-glass);
+  color: var(--text-primary); }
+.catalog-album:hover { border-color: var(--accent-glow); }
+.catalog-album > .art { width: 100%; aspect-ratio: 1.35; margin-bottom: 6px; }
+.catalog-album strong { font-size: 12px; font-weight: 650; }
+.catalog-album small { font-size: 10px; color: var(--text-muted); }
+.search-status { color: var(--text-muted); font-size: 12px; padding: 10px 5px; }
+.radio-controls { display: flex; align-items: flex-start; gap: 10px; flex-wrap: wrap; padding-block: 3px 8px; }
+.radio-controls .filter-row { margin: 0; }
+.country-picker { min-width: 0; width: min(100%, 22rem); }
+.country-picker > .button { max-width: 100%; min-width: 0; gap: 6px; white-space: nowrap; }
+.country-picker > .button svg, .country-flag { flex: none; }
+.country-popover { display: grid; gap: 8px; min-width: 0; width: 100%; margin-top: 7px; padding: 8px;
+  color: var(--text-primary); background: var(--surface-deep); border: 1px solid var(--border-color);
+  border-radius: var(--radius-ui); box-shadow: var(--shadow-depth); }
+.country-popover .inline-search, .country-popover input { min-width: 0; }
+.country-list { display: flex; flex-direction: column; gap: 2px; min-height: 0; min-width: 0;
+  max-height: min(18rem, calc(var(--ui-height, 100dvh) * .46)); overflow: hidden auto; overscroll-behavior: contain; }
+.country-option { flex: none; min-width: 0; min-height: 38px; display: grid; align-items: center;
+  grid-template-columns: 20px minmax(0,1fr) auto; gap: 6px; padding: 5px 7px; border: 0;
+  text-align: left; background: transparent; color: var(--text-primary); font-size: 12px; border-radius: var(--control-radius); }
+.country-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@font-face {
+  font-family: 'Twemoji Country Flags'; src: url('/art/flags/TwemojiCountryFlags.woff2') format('woff2');
+  font-display: swap; unicode-range: U+1F1E6-1F1FF;
+}
+.country-flag { font-family: 'Twemoji Country Flags', 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+  font-size: 15px; line-height: 1; }
+.country-count { padding: 2px 5px; border-radius: var(--control-radius); background: var(--surface-glass);
+  font-size: 10px; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--text-muted); }
+.country-option:hover, .country-option[aria-pressed=true] { background: var(--soft-accent); color: var(--accent-glow); }
+.country-empty { padding: 7px; color: var(--text-muted); font-size: 12px; }
+.visual-track { display: flex; align-items: center; gap: 8px; }
+.visual-track .art { width: 34px; height: 34px; }
+@media (max-width: 770px) {
+  .track-author { left: 44px; }
+  .catalog-scopes { row-gap: 6px; margin-bottom: 12px; padding-bottom: 8px; }
+  .catalog-scopes .chip { padding: 5px 9px; min-height: 32px; font-size: 11px; }
+  .catalog-albums { grid-template-columns: repeat(auto-fill, minmax(114px, 1fr)); }
+}
